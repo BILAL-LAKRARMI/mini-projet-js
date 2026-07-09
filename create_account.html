@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Créer un Compte</title>
+    <style>
+        body { background: #f2f2f2; font-family: sans-serif; display: flex; justify-content: center; align-items: center; min-height: 100vh; margin: 0; padding: 20px 0; }
+        .container { background: white; padding: 30px; border-radius: 5px; width: 350px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        input, select { width: 100%; padding: 8px; margin: 8px 0; box-sizing: border-box; }
+        button { width: 100%; padding: 10px; background: #4CAF50; color: white; border: none; font-size: 16px; cursor: pointer; }
+        .errors { color: red; font-size: 14px; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h3>Créer un Compte</h3>
+    <form id="registerForm">
+        <input type="text" id="nom" placeholder="Nom">
+        <input type="text" id="prenom" placeholder="Prénom">
+        <input type="number" id="age" placeholder="Âge">
+        <input type="text" id="pseudo" placeholder="Pseudo">
+        <input type="email" id="email" placeholder="Email">
+        <input type="password" id="password" placeholder="Mot de passe">
+        <input type="password" id="confirmPassword" placeholder="Confirmer Mot de passe">
+        
+        <label>Couleur préférée:</label>
+        <select id="couleur">
+            <option value="maroon">Maroon</option>
+            <option value="teal">Teal</option>
+            <option value="blue">Blue</option>
+            <option value="darkgreen">Dark Green</option>
+        </select>
+
+        <input type="text" id="devise" placeholder="Devise (ex: kr, DH)">
+        <input type="text" id="pays" placeholder="Pays">
+        
+        <label>Rôle:</label>
+        <select id="admin">
+            <option value="false">Visiteur</option>
+            <option value="true">Admin</option>
+        </select>
+
+        <button type="submit">S'inscrire</button>
+    </form>
+    <ul id="registerErrors" class="errors"></ul>
+    <p><a href="login.html">Retour à la page Login</a></p>
+</div>
+
+<script src="create_account.js"></script>
+</body>
+</html>

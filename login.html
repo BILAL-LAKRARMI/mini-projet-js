@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Login - Mini-Projet</title>
+    <style>
+        body { background-color: #76b852; font-family: sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        .login-box { background: white; padding: 40px; border-radius: 5px; box-shadow: 0 0 20px rgba(0,0,0,0.1); width: 300px; text-align: center; }
+        input[type="text"], input[type="password"] { width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ccc; background: #f2f2f2; box-sizing: border-box; }
+        button { width: 100%; padding: 10px; background: #4CAF50; border: none; color: white; font-size: 16px; cursor: pointer; }
+        button:disabled { background: #cccccc; cursor: not-allowed; }
+        .error-list { color: red; text-align: left; font-size: 14px; }
+        .links { margin-top: 15px; font-size: 14px; }
+        .remember-me { text-align: left; margin: 10px 0; }
+    </style>
+</head>
+<body>
+
+<div class="login-box">
+    <form id="loginForm">
+        <input type="text" id="username" placeholder="username">
+        <input type="password" id="password" placeholder="password">
+        <div class="remember-me">
+            <input type="checkbox" id="rememberMe"> <label for="rememberMe">Se Rappeler de moi</label>
+        </div>
+        <button type="submit" id="loginBtn">LOGIN</button>
+    </form>
+    <ul id="errorList" class="error-list"></ul>
+    <div class="links">
+        <a href="create_account.html">Create an account</a>
+    </div>
+</div>
+
+<script src="login.js"></script>
+</body>
+</html>
